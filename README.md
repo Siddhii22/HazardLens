@@ -1,4 +1,4 @@
-# HazardLens v3
+# HazardLens
 Monsoon preparedness research simulator. Run `python -m pip install -r requirements.txt` then `python -m streamlit run app.py`.
 The app uses local trained models and three complete historical reference days, with actual batch inference on rainfall scenarios. Population estimates are inherited from the supplied risk dataset and summed for flagged areas; they are not predicted affected population. The flood threshold is the existing validation threshold; false alarms are frequent. Terrain susceptibility is fixed. State labels are inherited, not independently validated. The scenic SVG is an original illustration; online OpenStreetMap tiles and optional fonts require internet. No API key. Not an emergency warning system.
 
