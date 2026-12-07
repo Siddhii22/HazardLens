@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+master_dataset_FINAL_v6.csv
+*.pdf
+
+community.sqlite3*
