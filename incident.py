@@ -16,7 +16,8 @@ def hotspots(df):
  return a
 
 def enrich(df,d):
- cols=['latitude','longitude','state','estimated_cell_population','risk_score_weighted','terrain']
- a=df.merge(d[cols],left_on=['lat','lon','state'],right_on=['latitude','longitude','state'],how='left',validate='many_to_one')
+ # Report state is a citizen selection, while dataset state is a heuristic.
+ cols=['latitude','longitude','estimated_cell_population','risk_score_weighted','terrain']
+ a=df.merge(d[cols],left_on=['lat','lon'],right_on=['latitude','longitude'],how='left',validate='many_to_one')
  a['review_priority']=[analyze(t)['priority'] for t in a.description]
  return a
