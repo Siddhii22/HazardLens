@@ -1,6 +1,6 @@
 # HazardLens AI
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](STREAMLIT_APP_URL)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://hazardlens-ai.streamlit.app/)
 
 AI- and GIS-based flood and landslide risk assessment for Assam and Meghalaya, Northeast India.
 
