@@ -1,5 +1,7 @@
 # HazardLens AI
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](STREAMLIT_APP_URL)
+
 AI- and GIS-based flood and landslide risk assessment for Assam and Meghalaya, Northeast India.
 
 HazardLens combines historical environmental data, machine learning, geospatial visualization and community incident reporting to support disaster preparedness and regional prioritization.
